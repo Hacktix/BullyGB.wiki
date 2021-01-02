@@ -1,5 +1,5 @@
 # BullyGB Test Cases
-* Initial VRAM Check (Documentation WIP)
-* Echo RAM (Documentation WIP)
-* BOOT Register (Documentation WIP)
-* DMA Bus Conflicts (Documentation WIP)
+* [BOOT Register](https://github.com/Hacktix/BullyGB/wiki/BOOT-Register)
+* [DMA Bus Conflicts](https://github.com/Hacktix/BullyGB/wiki/DMA-Bus-Conflicts)
+* [Echo RAM](https://github.com/Hacktix/BullyGB/wiki/Echo-RAM)
+* [Initial VRAM Check](https://github.com/Hacktix/BullyGB/wiki/Initial-VRAM-Check)
